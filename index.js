@@ -8,9 +8,9 @@ const server = http.createServer((req, res) => {
 
 // Define the port and host
 const port = 3000;
-const host = "localhost";
+// const host = "localhost";
 
 // Start the server
-server.listen(port, host, () => {
-    console.log(`Server running at http://${host}:${port}/`);
+server.listen(port, "0.0.0.0", () => {
+    console.log(`Listening on port 3000`);
 });
