@@ -1,16 +1,8 @@
-import http from "http";
+import express from "express";
+const app = express();
 
-// Create the server
-const server = http.createServer((req, res) => {
-    res.writeHead(200, { "Content-Type": "text/plain" });
-    res.end("Hello World");
-});
+app.use(express.static("public"));
 
-// Define the port and host
-const port = 3000;
-// const host = "localhost";
-
-// Start the server
-server.listen(port, "0.0.0.0", () => {
-    console.log(`Listening on port 3000`);
+app.listen(3000, () => {
+    console.log("Server listening on port 3000");
 });
